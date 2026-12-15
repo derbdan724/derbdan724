@@ -1,4 +1,4 @@
-# Hi, I'm derbdan724
+# Hi, I'm derbdan724, and I human
 
 I'm learning to code. Some of it I wrote myself, some of it I wrote
 with an AI looking over my shoulder, and I'm trying to shift that ratio.
